@@ -1,3 +1,6 @@
+# Init screencast
+https://drive.google.com/file/d/1r6UOcwZH2-JiMIL7P1kc-LRLawl2VNgK/view?usp=sharing
+
 # Use cases
 
 ## Выбор быстрого теста
